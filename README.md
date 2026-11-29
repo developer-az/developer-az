@@ -21,15 +21,15 @@
 
 ## About me
 
-- 💼 **Software Engineering Intern, Kin2College** (Summer 2026): Engineered Express REST APIs with JWT authentication and role-based authorization, implemented scheduled PostgreSQL notification processing with audit logging and duplicate-send prevention, and secured data access by moving client-side database mutations behind server-enforced functions. Established GitHub Actions CI and branch protection to enforce automated validation.
+- ≡ƒÆ╝ **Software Engineering Intern, Kin2College** (Summer 2026): Engineered Express REST APIs with JWT authentication and role-based authorization, implemented scheduled PostgreSQL notification processing with audit logging and duplicate-send prevention, and secured data access by moving client-side database mutations behind server-enforced functions. Established GitHub Actions CI and branch protection to enforce automated validation.
 
-- 🛰️ **Software Engineer Intern, Development Monitors** (Summer 2025): Developed Python-based geospatial data pipelines and a QGIS integration to process satellite and UAV imagery, extract building and waterway features, and persist structured geographic data in PostgreSQL for analysis and visualization across international development projects.
+- ≡ƒ¢░∩╕Å **Software Engineer Intern, Development Monitors** (Summer 2025): Developed Python-based geospatial data pipelines and a QGIS integration to process satellite and UAV imagery, extract building and waterway features, and persist structured geographic data in PostgreSQL for analysis and visualization across international development projects.
 
-- 🔗 **Software Development Intern, allBETs** (2025): Validated payment processing and fraud-prevention behavior across web and mobile platforms, tested transaction edge cases ahead of an iOS release, and contributed Solidity smart contract logic.
+- ≡ƒöù **Software Development Intern, allBETs** (2025): Validated payment processing and fraud-prevention behavior across web and mobile platforms, tested transaction edge cases ahead of an iOS release, and contributed Solidity smart contract logic.
 
-- 🌱 **Open source, [go-fast-cdn](https://github.com/kevinanielsen/go-fast-cdn)**: Opened a [GoReleaser config fix (#248)](https://github.com/kevinanielsen/go-fast-cdn/pull/248) as part of the CodePath AI Engineering Capstone.
+- ≡ƒî▒ **Open source, [go-fast-cdn](https://github.com/kevinanielsen/go-fast-cdn)**: Recent open-source work as part of the CodePath AI Engineering Capstone.
 
-- 🧑‍🏫 **Undergraduate course aide** for Computer Networking & Systems (INST346) and Object-Oriented Programming in Python (INST326): Help students troubleshoot Linux/SSH environments, PowerShell automation, Wireshark packet captures, and Python programming assignments.
+- ≡ƒºæΓÇì≡ƒÅ½ **Undergraduate course aide** for Computer Networking & Systems (INST346) and Object-Oriented Programming in Python (INST326): Help students troubleshoot Linux/SSH environments, PowerShell automation, Wireshark packet captures, and Python programming assignments.
 
 ## Featured projects
 
@@ -38,8 +38,8 @@
 | **[p2p-ledger](https://github.com/developer-az/p2p-ledger)** · [Try out here!](https://ledger.anthony-zhou.com) | Double-entry payments system designed around transactional correctness and concurrency safety. Implemented idempotent transfers, deterministic row-lock ordering to prevent deadlocks, and database-enforced ledger invariants. Used a transactional outbox to coordinate committed transactions with asynchronous event delivery. Added HTTP 503 load shedding after k6 testing exposed JVM memory exhaustion at 500 req/s on a 512 MB container. Integrated an LLM-powered assistant with server-enforced, account-scoped tool execution. | Java, Spring Boot, PostgreSQL, Kafka / AWS SQS, TypeScript, k6 |
 | **[Racket Form](https://racketform.anthony-zhou.com)** | Interactive tennis biomechanics and equipment analysis platform. Built 3D skeletal stroke visualization with corrected joint-transform calculations, including resolving elbow rotation artifacts during animation. Aggregates racket specifications and professional usage data through Next.js API routes, computes equipment scores from measurable attributes, and maintains player profiles using local-first persistence with cloud synchronization. | Next.js, TypeScript, React Three Fiber, PostgreSQL |
 | **[UMD Tennis Court Alerts](https://github.com/developer-az/tennis-court-reserve-umd)** | Automated reservation availability monitoring and notification service. Implemented scheduled availability checks, verified email subscriptions, and one-click unsubscribe functionality. Integrated GitHub Actions CI to run TypeScript checks, unit tests, and production builds on pushes to `main`. | Next.js, TypeScript, Upstash Redis, Resend, Vercel |
-| **[Commit Warrior](https://github.com/developer-az/commit-warrior)** · [Download for Windows](https://github.com/developer-az/commit-warrior/releases/latest) | Engineering activity dashboard built from public GitHub data: all-time commits, PRs, reviews, streaks and language mix, embeddable SVG cards, and a Rust + Tauri Windows app with a system-tray floating widget. | TypeScript, Node.js, Rust, Tauri, Express |
-| **[Portfolio](https://www.anthony-zhou.com)** | Interactive personal site with scroll-linked figures, a WebGL koi pond where each fish is a recently pushed public repo, and Spotify Wrapped-inspired expertise tiles. Measured with a headless Chrome scroll benchmark, with a still version for low-power devices. | Next.js, Framer Motion, Three.js, Sass |
+| **[Commit Warrior](https://github.com/developer-az/commit-warrior)** · [Download v2.6.3](https://github.com/developer-az/commit-warrior/releases/tag/v2.6.3) | Engineering activity dashboard built from public GitHub data: all-time commits, PRs, reviews, streaks and language mix, embeddable SVG cards, and a Rust + Tauri Windows app with a system-tray floating widget. | TypeScript, Node.js, Rust, Tauri, Express |
+| **[Portfolio](https://www.anthony-zhou.com)** | Interactive personal website featuring scroll-driven transitions, WebGL-rendered backgrounds, an expandable resume interface, and a Spotify Wrapped-inspired development activity visualization. | Next.js, Framer Motion, GSAP, Three.js, Sass |
 
 ## Tech stack
 
@@ -107,12 +107,12 @@
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
 ![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 
-I use a personalized AI agent setup in my daily development workflow. I follow it up with manual code analysis, refactoring, and debugging, backed by automated tests and CI pipelines.
+In my daily development workflow I leverage a personalized AI agent setup. I always follow up with to manually do code analysis, refactoring, and debugging every day and am versed in automated tests, and CI pipelines.
 
 ## GitHub stats
 
 <p align="center">
-  <a href="https://commit-warrior.vercel.app/?username=developer-az"><img height="165" src="https://commit-warrior.vercel.app/api/stats?username=developer-az&theme=professional&show_icons=true&hide_rank=true" alt="GitHub stats" /></a>
+  <a href="https://github.com/developer-az"><img height="165" src="https://commit-warrior.vercel.app/api/stats?username=developer-az&theme=professional&show_icons=true&hide_rank=true" alt="GitHub stats" /></a>
   <img height="165" src="https://commit-warrior.vercel.app/api/top-langs?username=developer-az&theme=professional&layout=compact" alt="Top languages" />
 </p>
 
