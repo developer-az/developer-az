@@ -9,7 +9,7 @@
   <strong>Software Engineering · Full-Stack & Data Systems</strong><br>
   B.S. in Information Science @ University of Maryland · May 2027<br>
   Building reliable APIs, transactional systems, and data-driven products with Java, TypeScript, Python, and PostgreSQL.<br>
-  <strong>Open to 2027 new-grad software engineering roles in Boston, DC, and New York.</strong>
+  <strong>Open to 2027 new-grad software engineering roles in the DC area (DMV), Boston, and New York.</strong>
 </p>
 
 <p align="center">
