@@ -112,8 +112,8 @@ I use a personalized AI agent setup in my daily development workflow. I follow i
 ## GitHub stats
 
 <p align="center">
-  <a href="https://commit-warrior.vercel.app/?username=developer-az"><img width="420" src="https://commit-warrior.vercel.app/api/stats?username=developer-az&theme=professional&show_icons=true&hide_rank=true" alt="GitHub stats" /></a>
-  <img width="420" src="https://commit-warrior.vercel.app/api/top-langs?username=developer-az&theme=professional&layout=compact" alt="Top languages" />
+  <a href="https://commit-warrior.vercel.app/?username=developer-az"><img width="420" src="https://commit-warrior.vercel.app/api/stats?username=developer-az&theme=default&show_icons=true&hide_rank=true" alt="GitHub stats" /></a>
+  <img width="420" src="https://commit-warrior.vercel.app/api/top-langs?username=developer-az&theme=default&layout=compact" alt="Top languages" />
 </p>
 
 <p align="center">
