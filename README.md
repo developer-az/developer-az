@@ -117,7 +117,7 @@ I use a personalized AI agent setup in my daily development workflow. I follow i
 </p>
 
 <p align="center">
-  <img width="840" src="https://commit-warrior.vercel.app/api/activity?username=developer-az&theme=professional&months=3" alt="Contribution activity" />
+  <img width="840" src="https://commit-warrior.vercel.app/api/activity?username=developer-az&theme=default&months=3" alt="Contribution activity" />
 </p>
 
 Generated with [Commit Warrior](https://github.com/developer-az/commit-warrior) — [view the full dashboard](https://commit-warrior.vercel.app/?username=developer-az).
